@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "daintree_plugin_qoder",
+  "project_id": "4d98b760-d4f5-4f52-a820-62ea7361ea07"
+}
